@@ -1,0 +1,39 @@
+body {
+    margin: 0px;
+}
+
+header, footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    border-color: black;
+    border-style: solid;
+
+    padding: 0% 2%;
+
+    height: 60px;
+}
+
+header {
+    border-width: 0px 0px 2px 0px;
+}
+
+footer {
+    border-width: 2px 0px 0px 0px;
+}
+
+main {
+    padding: 8px 16px;
+}
+
+a {
+    text-decoration: none;
+    color: rebeccapurple;
+
+    background: linear-gradient(0deg, rebeccapurple, black);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+}
