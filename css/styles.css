@@ -24,7 +24,11 @@ footer {
 }
 
 main {
-    padding: 8px 16px;
+    padding: 32px 16px;
+}
+
+h3 {
+    margin: 0px;
 }
 
 a {
@@ -36,4 +40,8 @@ a {
     background-clip: text;
     color: transparent;
     text-align: center;
+}
+
+input {
+    width: 40%;
 }
